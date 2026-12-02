@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Payment Details</title>
+		<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+		<style>
+			/* --- GLOBAL STYLES --- */
+			body {
+				font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+				padding: 40px 20px;
+				background-color: #f4f7f6; /* Light gray background */
+				color: #333;
+				line-height: 1.6;
+			}
+
+			/* --- CONTAINER & HEADING --- */
+			h1 {
+				text-align: center;
+				color: #1a1a1a;
+				margin-bottom: 30px;
+			}
+			form {
+				max-width: 500px; /* Slightly wider container */
+				margin: 0 auto;
+				padding: 30px;
+				border: 1px solid #e0e0e0;
+				border-radius: 12px;
+				background-color: #ffffff; /* White form background */
+				box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Soft shadow for depth */
+			}
+
+			/* --- INPUT STYLES --- */
+			label {
+				display: block;
+				margin-bottom: 5px;
+				font-weight: 600;
+				color: #555;
+			}
+			input[type="text"],
+			input[type="email"],
+			input[type="number"],
+			textarea {
+				width: 100%;
+				padding: 10px 12px; /* Increased padding */
+				margin-bottom: 20px; /* Increased bottom margin */
+				box-sizing: border-box;
+				border: 1px solid #ccc;
+				border-radius: 6px;
+				transition: border-color 0.3s, box-shadow 0.3s;
+			}
+			input:focus,
+			textarea:focus {
+				border-color: #3399cc; /* Highlight border on focus */
+				box-shadow: 0 0 0 3px rgba(51, 153, 204, 0.2); /* Soft blue glow */
+				outline: none;
+			}
+			textarea {
+				resize: vertical;
+			}
+
+			/* --- BUTTON STYLES --- */
+			button {
+				width: 100%; /* Full width button */
+				background-color: #3399cc; /* Primary Blue */
+				color: white;
+				padding: 12px 15px;
+				border: none;
+				border-radius: 6px;
+				cursor: pointer;
+				font-size: 16px;
+				font-weight: 700;
+				transition: background-color 0.3s, transform 0.1s;
+			}
+			button:hover {
+				background-color: #2a7fa8; /* Darker blue on hover */
+			}
+			button:active {
+				transform: translateY(1px); /* Little press effect */
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Payment Details</h1>
+
+		<form id="paymentForm" method="POST">
+			<label for="name">Full Name:</label>
+			<input type="text" id="name" name="name" required />
+
+			<label for="email">Email Address:</label>
+			<input type="email" id="email" name="email" required />
+
+			<label for="mobile">Mobile Number:</label>
+			<input type="text" id="mobile" name="mobile" maxlength="10" required />
+
+			<label for="address">Address:</label>
+			<textarea id="address" name="address" rows="3" required></textarea>
+
+			<label for="city">City:</label>
+			<input type="text" id="city" name="city" required />
+
+			<label for="state">State:</label>
+			<input type="text" id="state" name="state" required />
+
+			<label for="pincode">PIN Code:</label>
+			<input type="text" id="pincode" name="pincode" required />
+
+			<label for="amount">Amount (in Rupees):</label>
+			<input type="number" id="amount" name="amount" min="1" required />
+
+			<button type="submit">Pay Now</button>
+		</form>
+
+		<script>
+			const form = document.getElementById("paymentForm");
+
+			form.addEventListener("submit", async function (event) {
+				event.preventDefault();
+				const formData = new FormData(form);
+
+				try {
+					// Fetch call sends ALL form data to create_order.php
+					const response = await fetch("create_order.php", {
+						method: "POST",
+						body: formData,
+					});
+
+					const data = await response.json();
+
+					if (data.success && data.order_id) {
+						const options = {
+							key: data.key_id,
+							amount: data.amount,
+							currency: "INR",
+							name: "Sinchana Foundation",
+							description: "Donation/Service Fee",
+							order_id: data.order_id,
+							handler: function (response) {
+								// Success handler logic remains the same (redirect to verify.php)
+								const handlerForm = document.createElement("form");
+								handlerForm.method = "POST";
+								handlerForm.action = "verify.php";
+
+								[
+									"razorpay_payment_id",
+									"razorpay_order_id",
+									"razorpay_signature",
+								].forEach((key) => {
+									const input = document.createElement("input");
+									input.type = "hidden";
+									input.name = key;
+									input.value = response[key];
+									handlerForm.appendChild(input);
+								});
+
+								document.body.appendChild(handlerForm);
+								handlerForm.submit();
+							},
+							prefill: {
+								// Update prefill to use the data collected
+								name: formData.get("name"),
+								email: formData.get("email"),
+								contact: formData.get("mobile"),
+							},
+						};
+
+						const rzp1 = new Razorpay(options);
+						rzp1.open();
+					} else {
+						alert("Error creating order: " + (data.error || "Unknown error."));
+					}
+				} catch (error) {
+					console.error("Submission Error:", error);
+					alert("A communication error occurred.");
+				}
+			});
+		</script>
+	</body>
+</html>

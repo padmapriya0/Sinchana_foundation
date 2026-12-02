@@ -1,0 +1,60 @@
+[19-Dec-2025 07:46:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'paymentdb')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[02-Feb-2026 14:54:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'paymentdb')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[02-Feb-2026 14:54:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'paymentdb')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[02-Feb-2026 14:54:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'paymentdb')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[14-Feb-2026 07:06:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'paymentdb')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[14-Feb-2026 07:10:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'paymentdb')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[14-Feb-2026 07:12:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sinchanafoundation'@'localhost' (using password: YES) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'sinchanafoundat...', Object(SensitiveParameterValue), 'sinchana')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[14-Feb-2026 07:12:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sinchanafoundation'@'localhost' (using password: YES) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'sinchanafoundat...', Object(SensitiveParameterValue), 'sinchana')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[14-Feb-2026 07:14:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sinchanafoundation'@'localhost' (using password: YES) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'sinchanafoundat...', Object(SensitiveParameterValue), 'sinchana')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8
+[14-Feb-2026 07:28:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'sinchanafoundation'@'localhost' (using password: YES) in /home/natyakou/sinchanafoundation.org/db_connect.php:8
+Stack trace:
+#0 /home/natyakou/sinchanafoundation.org/db_connect.php(8): mysqli->__construct('localhost', 'sinchanafoundat...', Object(SensitiveParameterValue), 'sinchana')
+#1 /home/natyakou/sinchanafoundation.org/create_order.php(2): require('/home/natyakou/...')
+#2 {main}
+  thrown in /home/natyakou/sinchanafoundation.org/db_connect.php on line 8

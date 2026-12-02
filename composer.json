@@ -1,0 +1,14 @@
+{
+    "name": "sinchana_foundationsinchana/foundation",
+    "description": "Sinchana Foundation Razorpay Payment",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sinchana Foundation Razorpay Paymen"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "razorpay/razorpay": "^2.9"
+    }
+}

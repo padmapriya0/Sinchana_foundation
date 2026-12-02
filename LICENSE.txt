@@ -1,0 +1,439 @@
+ 
+
+ => FREE HTML TEMPLATE LICENSE BY HTML Codex
+
+ All free HTML templates by HTML Codex are licensed under a Creative Commons Attribution 4.0 International License which means you are not allowed to remove the author�s credit link/attribution link/backlink.
+
+ When you download or use our free HTML templates, it will attribute the following conditions.
+
+
+ => YOU ARE ALLOWED
+
+      1. You are allowed to use for your personal and commercial purposes.
+
+      2. You are allowed to modify/customize however you like.
+
+      3. You are allowed to convert/port for use for any CMS.
+
+      4. You are allowed to share/distribute under the HTML Codex brand name.
+
+      5. You are allowed to put a screenshot or a link on your blog posts or any other websites.
+
+
+ => YOU ARE NOT ALLOWED
+
+      1. You are not allowed to remove the author�s credit link/attribution link/backlink without purchasing Credit Removal License ( https://htmlcodex.com/credit-removal ).
+
+      2. You are not allowed to sell, resale, rent, lease, license, or sub-license.
+
+      3. You are not allowed to upload on your template websites or template collection websites or any other third party websites without our permission.
+
+
+ => If the template contains premium stock photos which are only for demo purposes and not distributed with the template. You need to purchase them separately from the corresponding stock photo website. You are responsible for adhering to the original license of them if necessary.
+
+
+ => This license can be terminated if you breach any of these conditions.
+
+
+ => PURCHASE CREDIT REMOVAL LICENSE ( https://htmlcodex.com/credit-removal )
+
+
+ <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ChariTeam - Free Nonprofit Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="" name="keywords" />
+    <meta content="" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Saira:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icon Font Stylesheet -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Spinner Start -->
+    <div
+      id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div class="spinner-grow text-primary" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Navbar Start -->
+    <div
+      class="container-fluid fixed-top px-0 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <div
+        class="top-bar text-white-50 row gx-0 align-items-center d-none d-lg-flex"
+      >
+        <div class="col-lg-6 px-5 text-start">
+          <small><i class="fa fa-phone-alt me-2"></i>+91 97414 74879</small>
+          <small class="ms-4"
+            ><i class="fa fa-envelope me-2"></i
+            >info@sinchanafoundation.org</small
+          >
+        </div>
+        <div class="col-lg-6 px-5 text-end">
+          <small>Follow us:</small>
+          <a class="text-white-50 ms-3" href=""
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a class="text-white-50 ms-3" href=""
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a class="text-white-50 ms-3" href=""
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a class="text-white-50 ms-3" href=""
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+
+      <nav
+        class="navbar navbar-expand-lg navbar-dark py-lg-0 px-lg-5 wow fadeIn"
+        data-wow-delay="0.1s"
+      >
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+          <img
+            src="img/Logo.jpeg"
+            alt="ChariTeam Logo"
+            class="img-fluid"
+            style="max-height: 50px"
+          />
+        </a>
+
+        <button
+          type="button"
+          class="navbar-toggler me-4"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarCollapse"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <div class="navbar-nav ms-auto p-4 p-lg-0">
+            <a href="index.html" class="nav-item nav-link active">Home</a>
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-bs-toggle="dropdown"
+                >About</a
+              >
+              <div class="dropdown-menu m-0">
+                <a href="about.html" class="dropdown-item"
+                  >Sinchana Foundation</a
+                >
+                <a href="Charitha Kudige.html" class="dropdown-item">Founder</a>
+                <a href="Jaya N.html" class="dropdown-item">Trustees</a>
+              </div>
+            </div>
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-bs-toggle="dropdown"
+                >Services</a
+              >
+              <div class="dropdown-menu m-0">
+                <a href="Children Program.html" class="dropdown-item"
+                  >Children program</a
+                >
+                <a href="Parent Program.html" class="dropdown-item"
+                  >Parent program</a
+                >
+                <a href="Workshop.html" class="dropdown-item">Workshop</a>
+                <a href="Teachers Traning Program.html" class="dropdown-item"
+                  >Teachers traning program</a
+                >
+                <a href="On Board Services.html" class="dropdown-item"
+                  >On board services in other schools</a
+                >
+                <a href="On Board Services.html" class="dropdown-item"
+                  >Collaboration with other institutions</a
+                >
+                <a href="On Board Services.html" class="dropdown-item"
+                  >Day care
+                </a>
+              </div>
+            </div>
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-bs-toggle="dropdown"
+                >Projects</a
+              >
+              <div class="dropdown-menu m-0">
+                <a href="service.html" class="dropdown-item"
+                  >Ongoing Projects</a
+                >
+                <a href="donate.html" class="dropdown-item">Future projects</a>
+              </div>
+            </div>
+            <a href="Sinchana Journals.html" class="nav-item nav-link"
+              >Sinchana Journals</a
+            >
+            <a href="Gallery.html" class="nav-item nav-link">Gallery</a>
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-bs-toggle="dropdown"
+                >Careers</a
+              >
+              <div class="dropdown-menu m-0">
+                <a href="service.html" class="dropdown-item">Internships</a>
+                <a href="Volunteers.html" class="dropdown-item">Volunteers</a>
+              </div>
+            </div>
+            <a href="contact.html" class="nav-item nav-link">Contact</a>
+          </div>
+          <div class="d-none d-lg-flex ms-2">
+            <a class="btn btn-outline-primary py-2 px-3" href="">
+              Donate Now
+              <div
+                class="d-inline-flex btn-sm-square bg-white text-primary rounded-circle ms-2"
+              >
+                <i class="fa fa-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div
+      class="container-fluid page-header mb-5 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <div class="container text-center">
+        <h1 class="display-4 text-white animated slideInDown mb-4">
+          Children program
+        </h1>
+        <nav aria-label="breadcrumb animated slideInDown">
+          <ol class="breadcrumb justify-content-center mb-0">
+            <li class="breadcrumb-item">
+              <a class="text-white" href="index.html">Home</a>
+            </li>
+            <li class="breadcrumb-item text-primary active" aria-current="page">
+              Children program
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Cards Section Start -->
+    <div class="container-xxl py-5">
+      <div class="container">
+        <div class="row g-4 justify-content-center">
+          <!-- CARD 1 -->
+          <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+            <div
+              class="event-card shadow-sm rounded-4 overflow-hidden bg-white"
+            >
+              <div class="position-relative">
+                <img src="img/courses-3.jpg" class="img-fluid" alt="" />
+              </div>
+              <div class="p-4 text-center">
+                <h5 class="fw-bold">Card</h5>
+                <p class="text-success mb-3" style="color: #ff6f0f">
+                  15 November 2025
+                </p>
+                <a class="btn btn-primary py-2 px-3 me-3" href="">
+                  Read More
+                  <div
+                    class="d-inline-flex btn-sm-square bg-white text-primary rounded-circle ms-2"
+                  >
+                    <i class="fa fa-arrow-right"></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+            <div
+              class="event-card shadow-sm rounded-4 overflow-hidden bg-white"
+            >
+              <div class="position-relative">
+                <img src="img/courses-3.jpg" class="img-fluid" alt="" />
+              </div>
+              <div class="p-4 text-center">
+                <h5 class="fw-bold">Card</h5>
+                <p class="text-success mb-3">18 October 2025</p>
+                <a class="btn btn-primary py-2 px-3 me-3" href="">
+                  Read More
+                  <div
+                    class="d-inline-flex btn-sm-square bg-white text-primary rounded-circle ms-2"
+                  >
+                    <i class="fa fa-arrow-right"></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+            <div
+              class="event-card shadow-sm rounded-4 overflow-hidden bg-white"
+            >
+              <div class="position-relative">
+                <img src="img/courses-3.jpg" class="img-fluid" alt="" />
+              </div>
+              <div class="p-4 text-center">
+                <h5 class="fw-bold">Card</h5>
+                <p class="text-success mb-3">22 October 2025</p>
+                <a class="btn btn-primary py-2 px-3 me-3" href="">
+                  Read More
+                  <div
+                    class="d-inline-flex btn-sm-square bg-white text-primary rounded-circle ms-2"
+                  >
+                    <i class="fa fa-arrow-right"></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Cards Section End -->
+
+    <!-- Footer Start -->
+    <div
+      class="container-fluid bg-dark text-white-50 footer mt-5 pt-5 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <div class="container py-5">
+        <div class="row g-5">
+          <div class="col-lg-3 col-md-6">
+            <h1 class="fw-bold text-primary mb-4">
+              Chari<span class="text-white">Team</span>
+            </h1>
+            <p>
+              Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat
+              ipsum et lorem et sit, sed stet lorem sit clita
+            </p>
+            <div class="d-flex pt-2">
+              <a class="btn btn-square me-1" href=""
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a class="btn btn-square me-1" href=""
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a class="btn btn-square me-1" href=""
+                ><i class="fab fa-youtube"></i
+              ></a>
+              <a class="btn btn-square me-0" href=""
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-light mb-4">Address</h5>
+            <p>
+              <i class="fa fa-map-marker-alt me-3"></i>123 Street, New York, USA
+            </p>
+            <p><i class="fa fa-phone-alt me-3"></i>+012 345 67890</p>
+            <p><i class="fa fa-envelope me-3"></i>info@example.com</p>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-light mb-4">Quick Links</h5>
+            <a class="btn btn-link" href="">About Us</a>
+            <a class="btn btn-link" href="">Contact Us</a>
+            <a class="btn btn-link" href="">Our Services</a>
+            <a class="btn btn-link" href="">Terms & Condition</a>
+            <a class="btn btn-link" href="">Support</a>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="text-light mb-4">Newsletter</h5>
+            <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
+            <div class="position-relative mx-auto" style="max-width: 400px">
+              <input
+                class="form-control bg-transparent w-100 py-3 ps-4 pe-5"
+                type="text"
+                placeholder="Your email"
+              />
+              <button
+                type="button"
+                class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"
+              >
+                SignUp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid copyright">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+              &copy; <a href="#">Your Site Name</a>, All Right Reserved.
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+              <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+              Designed By <a href="https://htmlcodex.com">HTML Codex</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"
+      ><i class="bi bi-arrow-up"></i
+    ></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/parallax/parallax.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
